@@ -1,0 +1,12 @@
+{
+  "name": "monorepo-lifecycle",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@vltpkg/skills": "^1.8.0"
+  },
+  "engines": {
+    "node": ">=26"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(vlt install:*)",
+      "Bash(vlt query:*)",
+      "Bash(vlt skills list:*)",
+      "Bash(vlt deploy:*)",
+      "Bash(vlr:*)",
+      "Bash(node:*)"
+    ]
+  }
+}

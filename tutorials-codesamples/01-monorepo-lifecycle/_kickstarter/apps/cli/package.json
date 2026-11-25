@@ -1,0 +1,16 @@
+{
+  "name": "cli",
+  "version": "1.0.0",
+  "private": true,
+  "bin": {
+    "dates": "./index.ts"
+  },
+  "files": [
+    "index.ts"
+  ],
+  "type": "module",
+  "scripts": {
+    "start": "node index.ts",
+    "dev": "node --watch index.ts"
+  }
+}

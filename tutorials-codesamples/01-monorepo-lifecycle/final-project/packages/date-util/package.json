@@ -1,0 +1,23 @@
+{
+  "name": "@erickwendel/date-util",
+  "version": "1.0.0",
+  "description": "Format dates and date strings",
+  "license": "MIT",
+  "files": [
+    "index.ts",
+    "skills"
+  ],
+  "type": "module",
+  "exports": "./index.ts",
+  "scripts": {
+    "test": "node --test",
+    "test:dev": "node --test --watch",
+    "test:cov": "c8 node --test"
+  },
+  "dependencies": {
+    "@erickwendel/string-util": "workspace:*"
+  },
+  "devDependencies": {
+    "c8": "catalog:"
+  }
+}
