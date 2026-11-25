@@ -2,6 +2,9 @@
   "name": "how-to-work-with-monorepos-in-2026",
   "private": true,
   "type": "module",
+  "scripts": {
+    "start": "node apps/cli/index.ts"
+  },
   "devDependencies": {
     "@types/node": "^26.6.6"
   },

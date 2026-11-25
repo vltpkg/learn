@@ -8,7 +8,7 @@ A small TypeScript monorepo taken through the whole packaging lifecycle with vlt
 
 ## Folders
 
-- [`_kickstarter`](./_kickstarter): where the video starts. The code and tests are written; nothing is wired together yet (no `vlt.json`, no `workspace:*` deps).
+- [`_kickstarter`](./_kickstarter): where the video starts. `date-util` and `string-util` are written with their tests, the cli only prints `hello world` (`vlr start`), and nothing is wired together yet (no `vlt.json`, no `workspace:*` deps).
 - [`final-project`](./final-project): the project after every step of the video ran on it, and nothing else. In the video an agent writes `logger` live, so yours may differ.
 
 ```text
@@ -18,7 +18,7 @@ packages/date-util        @erickwendel/date-util, depends on string-util
 packages/string-util      @erickwendel/string-util
 ```
 
-Every package ships an agent skill in `skills/<name>/SKILL.md`. The links to them, and to vlt's own skills from `@vltpkg/skills`, aren't committed: vlt creates them in `.claude/skills` and `.agents/skills` when you run `vlt install`, and gitignores them. `vlt skills list` shows all six.
+Every package ships an agent skill in `skills/<name>/SKILL.md`. vlt links each one, plus vlt's own skills from `@vltpkg/skills`, into `.claude/skills` and `.agents/skills` when you run `vlt install`. The links point into `node_modules`, so vlt gitignores them: on GitHub those folders only hold that `.gitignore`. `vlt skills list` shows all six.
 
 ## Run it
 

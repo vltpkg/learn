@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "vlr -w apps/cli start",
+    "start": "node apps/cli/index.ts",
     "test": "vlr --recursive --if-present test",
     "deploy": "vlt deploy -w apps/cli ./dist/cli"
   },
