@@ -12,8 +12,5 @@
     "test": "node --test",
     "test:dev": "node --test --watch",
     "test:cov": "c8 node --test"
-  },
-  "devDependencies": {
-    "c8": "^10.1.3"
   }
 }

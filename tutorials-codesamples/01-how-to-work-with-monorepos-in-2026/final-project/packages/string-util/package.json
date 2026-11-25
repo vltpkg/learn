@@ -1,6 +1,6 @@
 {
   "name": "@erickwendel/string-util",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "description": "Tiny string helpers",
   "license": "MIT",
   "files": [

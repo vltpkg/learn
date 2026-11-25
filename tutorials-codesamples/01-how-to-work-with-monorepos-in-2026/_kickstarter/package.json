@@ -3,8 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node apps/cli/index.ts",
-    "start:web": "npx --yes vite apps/web"
+    "start:cli": "node apps/cli/index.ts",
+    "start:web": "vlr -w apps/web dev"
   },
   "devDependencies": {
     "@types/node": "^26.6.6"

@@ -1,8 +1,8 @@
 # >>> vlt agent skills (links into node_modules)
+/date-util
 /dss-query
+/logger
 /vlt-cli
 /vlt-registry-migration
-/date-util
 /string-util
-/logger
 # <<< vlt agent skills

@@ -1,10 +1,11 @@
-import StringUtil from '../string-util/index.ts'
+import StringUtil from '@erickwendel/string-util'
 
 const availableFormats = {
   'dd-mm-yyyy': '$<day>-$<month>-$<year>',
   'dd/mm/yyyy': '$<day>/$<month>/$<year>',
   'yyyy-mm-dd': '$<year>-$<month>-$<day>',
   'yyyy/mm/dd': '$<year>/$<month>/$<day>',
+  'dd.mm.yyyy': '$<day>.$<month>.$<year>',
 }
 
 export type DateFormat = keyof typeof availableFormats
