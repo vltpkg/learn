@@ -8,7 +8,7 @@ A small TypeScript monorepo taken through the whole packaging lifecycle with vlt
 
 ## Folders
 
-- [`_kickstarter`](./_kickstarter): where the video starts. `date-util` and `string-util` are written with their tests, the `web` app (`index.html` + `index.js`, built with Vite) is written on top of `date-util`, the cli only prints `hello world` (`vlr start`), and nothing is wired together yet (no `vlt.json`, no `workspace:*` deps).
+- [`_kickstarter`](./_kickstarter): where the video starts. `date-util` and `string-util` are written with their tests, the `web` app (`index.html` + `index.js`, built with Vite) is written on top of `date-util`, and the cli prints dates (`vlr start`) by importing `date-util` through a relative path, `../../packages/date-util/index.ts`, the same way `date-util` reaches `string-util`. That works in the repo but breaks as soon as you copy the cli out to deploy it. Nothing is wired together yet (no `vlt.json`, no `workspace:*` deps).
 - [`final-project`](./final-project): the project after every step of the video ran on it, and nothing else. In the video an agent writes `logger` live, so yours may differ.
 
 ```text

@@ -1,4 +1,4 @@
-import StringUtil from '@erickwendel/string-util'
+import StringUtil from '../string-util/index.ts'
 
 const availableFormats = {
   'dd-mm-yyyy': '$<day>-$<month>-$<year>',
