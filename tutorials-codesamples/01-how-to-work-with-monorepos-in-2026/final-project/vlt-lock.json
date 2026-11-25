@@ -88,6 +88,7 @@
     "file~_d @vltpkg/skills": "dev ^1.8.2 ~npm~@vltpkg+skills@1.8.2",
     "workspace~apps+cli @erickwendel/date-util": "prod workspace:* workspace~packages+date-util",
     "workspace~apps+cli @erickwendel/logger": "prod workspace:* workspace~packages+logger",
+    "workspace~apps+web @erickwendel/date-util": "prod workspace:* workspace~packages+date-util",
     "workspace~packages+date-util c8": "dev catalog: ~npm~c8@10.1.3~peer.60232dc48e2765a9",
     "workspace~packages+date-util @erickwendel/string-util": "prod workspace:* workspace~packages+string-util",
     "workspace~packages+logger c8": "dev catalog: ~npm~c8@10.1.3~peer.60232dc48e2765a9",

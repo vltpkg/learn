@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node apps/cli/index.ts"
+    "start": "node apps/cli/index.ts",
+    "start:web": "node apps/web/index.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.6"

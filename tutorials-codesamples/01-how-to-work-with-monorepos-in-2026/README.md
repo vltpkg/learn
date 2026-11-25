@@ -8,11 +8,12 @@ A small TypeScript monorepo taken through the whole packaging lifecycle with vlt
 
 ## Folders
 
-- [`_kickstarter`](./_kickstarter): where the video starts. `date-util` and `string-util` are written with their tests, the cli only prints `hello world` (`vlr start`), and nothing is wired together yet (no `vlt.json`, no `workspace:*` deps).
+- [`_kickstarter`](./_kickstarter): where the video starts. `date-util` and `string-util` are written with their tests, the `web` app is written on top of `date-util`, the cli only prints `hello world` (`vlr start`), and nothing is wired together yet (no `vlt.json`, no `workspace:*` deps).
 - [`final-project`](./final-project): the project after every step of the video ran on it, and nothing else. In the video an agent writes `logger` live, so yours may differ.
 
 ```text
 apps/cli                  private app, logs formatted dates with logger
+apps/web                  private app, an HTML page with today's date in every format
 packages/logger           @erickwendel/logger, depends on date-util
 packages/date-util        @erickwendel/date-util, depends on string-util
 packages/string-util      @erickwendel/string-util
@@ -26,11 +27,13 @@ Every package ships an agent skill in `skills/<name>/SKILL.md`. vlt links each o
 cd final-project
 vlt install
 vlr start
+vlr start:web
 vlr test
-vlr deploy
+vlr deploy:cli
+vlr deploy:web
 ```
 
-`start` runs the cli, `test` runs every package's tests, and `deploy` ships the cli with only its production dependencies to `dist/cli`.
+`start` runs the cli and `start:web` serves the page on http://localhost:3000. `test` runs every package's tests. The two apps share `date-util`, but each deploys on its own with only what it uses: `deploy:cli` ships the cli with `logger`, `date-util` and `string-util` to `dist/cli`, and `deploy:web` ships the page with `date-util` and `string-util` to `dist/web`.
 
 ## Follow along
 

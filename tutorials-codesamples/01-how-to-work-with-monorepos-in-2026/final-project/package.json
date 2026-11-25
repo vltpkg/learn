@@ -4,8 +4,10 @@
   "type": "module",
   "scripts": {
     "start": "node apps/cli/index.ts",
+    "start:web": "node apps/web/index.ts",
     "test": "vlr --recursive --if-present test",
-    "deploy": "vlt deploy -w apps/cli ./dist/cli"
+    "deploy:cli": "vlt deploy -w apps/cli ./dist/cli",
+    "deploy:web": "vlt deploy -w apps/web ./dist/web"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",

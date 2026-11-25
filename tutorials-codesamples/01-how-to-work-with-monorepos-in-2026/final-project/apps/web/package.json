@@ -1,0 +1,17 @@
+{
+  "name": "web",
+  "version": "1.0.0",
+  "private": true,
+  "files": [
+    "index.ts",
+    "index.html"
+  ],
+  "type": "module",
+  "scripts": {
+    "start": "node index.ts",
+    "dev": "node --watch index.ts"
+  },
+  "dependencies": {
+    "@erickwendel/date-util": "workspace:*"
+  }
+}
