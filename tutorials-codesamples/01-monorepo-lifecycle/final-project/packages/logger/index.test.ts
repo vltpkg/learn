@@ -5,7 +5,10 @@ import type { DateFormat } from '@erickwendel/date-util'
 
 describe('Logger.line', () => {
   it('prefixes the message with the date as dd/mm/yyyy by default', () => {
-    assert.equal(Logger.line('server started', new Date('2026-11-18')), '[18/11/2026] server started')
+    assert.equal(
+      Logger.line('server started', new Date('2026-11-18')),
+      '[18/11/2026] server started',
+    )
   })
 
   it('uses the format it is given', () => {
