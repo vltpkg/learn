@@ -1,0 +1,22 @@
+{
+  "name": "@erickwendel/logger",
+  "version": "1.0.0",
+  "description": "Log lines prefixed with a formatted date",
+  "license": "MIT",
+  "files": [
+    "index.ts"
+  ],
+  "type": "module",
+  "exports": "./index.ts",
+  "scripts": {
+    "test": "node --test",
+    "test:dev": "node --test --watch",
+    "test:cov": "c8 node --test"
+  },
+  "dependencies": {
+    "@erickwendel/date-util": "workspace:*"
+  },
+  "devDependencies": {
+    "c8": "catalog:"
+  }
+}
