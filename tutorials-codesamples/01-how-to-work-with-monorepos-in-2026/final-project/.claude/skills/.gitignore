@@ -3,4 +3,6 @@
 /vlt-cli
 /vlt-registry-migration
 /date-util
+/string-util
+/logger
 # <<< vlt agent skills

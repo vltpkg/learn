@@ -1,0 +1,17 @@
+{
+  "name": "how-to-work-with-monorepos-in-2026",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vlr -w apps/cli start",
+    "test": "vlr --recursive --if-present test",
+    "deploy": "vlt deploy -w apps/cli ./dist/cli"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@vltpkg/skills": "^1.8.2"
+  },
+  "engines": {
+    "node": ">=26"
+  }
+}

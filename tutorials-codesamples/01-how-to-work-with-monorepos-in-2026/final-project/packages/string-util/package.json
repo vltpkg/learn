@@ -1,10 +1,11 @@
 {
-  "name": "@erickwendel/logger",
-  "version": "1.0.0",
-  "description": "Log lines prefixed with a formatted date",
+  "name": "@erickwendel/string-util",
+  "version": "1.0.1",
+  "description": "Tiny string helpers",
   "license": "MIT",
   "files": [
-    "index.ts"
+    "index.ts",
+    "skills"
   ],
   "type": "module",
   "exports": "./index.ts",
@@ -12,9 +13,6 @@
     "test": "node --test",
     "test:dev": "node --test --watch",
     "test:cov": "c8 node --test"
-  },
-  "dependencies": {
-    "@erickwendel/date-util": "workspace:*"
   },
   "devDependencies": {
     "c8": "catalog:"

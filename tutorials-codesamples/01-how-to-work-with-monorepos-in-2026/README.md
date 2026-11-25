@@ -1,4 +1,4 @@
-# 01: Monorepo packaging lifecycle with vlt
+# 01: How to work with monorepos in 2026
 
 A small TypeScript monorepo taken through the whole packaging lifecycle with vlt: workspaces, linking, shared versions, running scripts, querying the graph, publishing, deploying, and shipping agent skills.
 
@@ -9,16 +9,28 @@ A small TypeScript monorepo taken through the whole packaging lifecycle with vlt
 ## Folders
 
 - [`_kickstarter`](./_kickstarter): where the video starts. The code and tests are written; nothing is wired together yet (no `vlt.json`, no `workspace:*` deps).
-- [`final-project`](./final-project): the end state, with workspaces, `catalog`, the `date-util` agent skill and the `logger` package. In the video an agent writes `logger` live, so yours may differ: this one is a reference.
+- [`final-project`](./final-project): the project after every step of the video ran on it, and nothing else. In the video an agent writes `logger` live, so yours may differ.
 
 ```text
-apps/cli                  private app, prints formatted dates and a log line
+apps/cli                  private app, logs formatted dates with logger
 packages/logger           @erickwendel/logger, depends on date-util
-packages/date-util        @erickwendel/date-util, depends on string-util, ships an agent skill
+packages/date-util        @erickwendel/date-util, depends on string-util
 packages/string-util      @erickwendel/string-util
 ```
 
-The agent skills (vlt's own, from `@vltpkg/skills`, and `date-util`'s) aren't committed: run `vlt install` in `final-project` and vlt links them into `.claude/skills` and `.agents/skills`. `vlt skills list` shows them.
+Every package ships an agent skill in `skills/<name>/SKILL.md`. The links to them, and to vlt's own skills from `@vltpkg/skills`, aren't committed: vlt creates them in `.claude/skills` and `.agents/skills` when you run `vlt install`, and gitignores them. `vlt skills list` shows all six.
+
+## Run it
+
+```bash
+cd final-project
+vlt install
+vlr start
+vlr test
+vlr deploy
+```
+
+`start` runs the cli, `test` runs every package's tests, and `deploy` ships the cli with only its production dependencies to `dist/cli`.
 
 ## Follow along
 

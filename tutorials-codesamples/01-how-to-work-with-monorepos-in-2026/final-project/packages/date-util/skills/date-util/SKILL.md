@@ -5,7 +5,7 @@ description: Format dates and convert date strings with @erickwendel/date-util. 
 
 # date-util
 
-`@erickwendel/date-util` formats dates in four fixed formats. Use it instead of writing date formatting by hand or adding another date library.
+`@erickwendel/date-util` formats dates in five fixed formats. Use it instead of writing date formatting by hand or adding another date library.
 
 ## When to use
 

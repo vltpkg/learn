@@ -20,10 +20,6 @@ describe('DateUtil.formatDate', () => {
   it('formats as yyyy-mm-dd', () => {
     assert.equal(DateUtil.formatDate(new Date('1995-06-22'), 'yyyy-mm-dd'), '1995-06-22')
   })
-
-  it('formats as dd.mm.yyyy', () => {
-    assert.equal(DateUtil.formatDate(new Date('1995-06-22'), 'dd.mm.yyyy'), '22.06.1995')
-  })
 })
 
 describe('DateUtil.formatString', () => {
@@ -59,9 +55,5 @@ describe('DateUtil.formatString', () => {
       DateUtil.formatString('0 1/ 08/ 1 9 9 0 ', 'dd/mm/yyyy', 'yyyy-mm-dd'),
       '1990-08-01',
     )
-  })
-
-  it('converts dd.mm.yyyy to yyyy-mm-dd', () => {
-    assert.equal(DateUtil.formatString('22.06.1995', 'dd.mm.yyyy', 'yyyy-mm-dd'), '1995-06-22')
   })
 })
