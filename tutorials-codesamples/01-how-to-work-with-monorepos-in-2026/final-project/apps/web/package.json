@@ -3,15 +3,16 @@
   "version": "1.0.0",
   "private": true,
   "files": [
-    "index.ts",
-    "index.html"
+    "dist"
   ],
   "type": "module",
   "scripts": {
-    "start": "node index.ts",
-    "dev": "node --watch index.ts"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
-  "dependencies": {
-    "@erickwendel/date-util": "workspace:*"
+  "devDependencies": {
+    "@erickwendel/date-util": "workspace:*",
+    "vite": "^8.3.8"
   }
 }

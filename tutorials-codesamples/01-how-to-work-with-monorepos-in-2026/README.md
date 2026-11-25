@@ -8,12 +8,12 @@ A small TypeScript monorepo taken through the whole packaging lifecycle with vlt
 
 ## Folders
 
-- [`_kickstarter`](./_kickstarter): where the video starts. `date-util` and `string-util` are written with their tests, the `web` app is written on top of `date-util`, the cli only prints `hello world` (`vlr start`), and nothing is wired together yet (no `vlt.json`, no `workspace:*` deps).
+- [`_kickstarter`](./_kickstarter): where the video starts. `date-util` and `string-util` are written with their tests, the `web` app (`index.html` + `index.js`, built with Vite) is written on top of `date-util`, the cli only prints `hello world` (`vlr start`), and nothing is wired together yet (no `vlt.json`, no `workspace:*` deps).
 - [`final-project`](./final-project): the project after every step of the video ran on it, and nothing else. In the video an agent writes `logger` live, so yours may differ.
 
 ```text
 apps/cli                  private app, logs formatted dates with logger
-apps/web                  private app, an HTML page with today's date in every format
+apps/web                  private app, a static page (index.html + index.js, Vite) with today's date in every format
 packages/logger           @erickwendel/logger, depends on date-util
 packages/date-util        @erickwendel/date-util, depends on string-util
 packages/string-util      @erickwendel/string-util
@@ -33,7 +33,7 @@ vlr deploy:cli
 vlr deploy:web
 ```
 
-`start` runs the cli and `start:web` serves the page on http://localhost:3000. `test` runs every package's tests. The two apps share `date-util`, but each deploys on its own with only what it uses: `deploy:cli` ships the cli with `logger`, `date-util` and `string-util` to `dist/cli`, and `deploy:web` ships the page with `date-util` and `string-util` to `dist/web`.
+`start` runs the cli and `start:web` serves the page with Vite on http://localhost:5173. `test` runs every package's tests. The two apps share `date-util`, but each deploys its own way: `deploy:cli` ships the cli with `logger`, `date-util` and `string-util` to `dist/cli`, ready for Node. `deploy:web` builds the page first, so `date-util` is bundled in and stays a devDependency, and ships only the static files to `dist/web`.
 
 ## Follow along
 

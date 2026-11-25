@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "start": "node apps/cli/index.ts",
-    "start:web": "node apps/web/index.ts"
+    "start:web": "vlr -w apps/web dev"
   },
   "devDependencies": {
     "@types/node": "^26.6.6"
