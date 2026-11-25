@@ -8,12 +8,12 @@ A small TypeScript monorepo taken through the whole packaging lifecycle with vlt
 
 ## Folders
 
-- [`_kickstarter`](./_kickstarter): where the video starts. `date-util` and `string-util` are written with their tests, the `web` app (`index.html` + `index.js`, built with Vite) is written on top of `date-util`, and the cli prints dates (`vlr start`) by importing `date-util` through a relative path, `../../packages/date-util/index.ts`, the same way `date-util` reaches `string-util`. That works in the repo but breaks as soon as you copy the cli out to deploy it. Nothing is wired together yet (no `vlt.json`, no `workspace:*` deps).
+- [`_kickstarter`](./_kickstarter): where the video starts. `date-util` and `string-util` are written with their tests, the `web` app (`index.html` + `index.js`) only shows `hello world` (`vlr start:web` runs Vite through `vlx`, so nothing needs installing yet), and the cli prints dates (`vlr start`) by importing `date-util` through a relative path, `../../packages/date-util/index.ts`, the same way `date-util` reaches `string-util`. That works in the repo but breaks as soon as you copy the cli out to deploy it. Nothing is wired together yet (no `vlt.json`, no `workspace:*` deps).
 - [`final-project`](./final-project): the project after every step of the video ran on it, and nothing else. In the video an agent writes `logger` live, so yours may differ.
 
 ```text
 apps/cli                  private app, logs formatted dates with logger
-apps/web                  private app, a static page (index.html + index.js, Vite) with today's date in every format
+apps/web                  private app, a static page (index.html + index.js, Vite) that shows a date in every format and logs with logger
 packages/logger           @erickwendel/logger, depends on date-util
 packages/date-util        @erickwendel/date-util, depends on string-util
 packages/string-util      @erickwendel/string-util

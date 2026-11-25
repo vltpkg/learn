@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "start": "node apps/cli/index.ts",
-    "start:web": "vlr -w apps/web dev"
+    "start:web": "vlx --yes vite apps/web"
   },
   "devDependencies": {
     "@types/node": "^26.6.6"

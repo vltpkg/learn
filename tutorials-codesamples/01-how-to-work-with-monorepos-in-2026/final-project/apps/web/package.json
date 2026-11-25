@@ -13,6 +13,7 @@
   },
   "devDependencies": {
     "@erickwendel/date-util": "workspace:*",
+    "@erickwendel/logger": "workspace:*",
     "vite": "^8.3.8"
   }
 }
