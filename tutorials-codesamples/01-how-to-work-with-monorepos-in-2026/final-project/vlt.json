@@ -1,7 +1,8 @@
 {
   "workspaces": [
     "packages/*",
-    "apps/*"
+    "apps/*",
+    "mypkg"
   ],
   "config": {
     "allow-skills": ":not(:malware), #@vltpkg/skills"

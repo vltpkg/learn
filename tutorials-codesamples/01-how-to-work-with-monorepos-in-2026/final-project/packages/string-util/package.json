@@ -4,8 +4,7 @@
   "description": "Tiny string helpers",
   "license": "MIT",
   "files": [
-    "index.ts",
-    "skills"
+    "index.ts"
   ],
   "type": "module",
   "exports": "./index.ts",
