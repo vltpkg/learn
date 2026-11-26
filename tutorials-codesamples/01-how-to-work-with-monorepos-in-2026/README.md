@@ -1,6 +1,6 @@
 # 01: How to work with monorepos in 2026
 
-A small TypeScript monorepo taken through package management with vlt: workspaces, linking apps to local packages, deploying each app on its own, shared versions, querying the dependency graph, and shipping agent skills.
+A small TypeScript monorepo taken through package management with vlt: workspaces, linking apps to local packages, deploying each app on its own, querying the dependency graph for security issues, and agent skills.
 
 ## Assets
 
@@ -8,7 +8,7 @@ A small TypeScript monorepo taken through package management with vlt: workspace
 
 ## Folders
 
-- [`_kickstarter`](./_kickstarter): where the video starts. All the code is written. The three packages already depend on each other with `workspace:*`, but there are no workspaces yet. The cli imports the packages through relative paths (`../../packages/date-util/index.ts`), which breaks as soon as you deploy it, and the web page only shows `hello world`.
+- [`_kickstarter`](./_kickstarter): where the video starts. All the code is written. The three packages already depend on each other with `workspace:*`, but there are no workspaces yet. Both apps import the packages through relative paths (`../../packages/date-util/index.ts`), which breaks as soon as you deploy the cli.
 - [`final-project`](./final-project): the project after every step of the video ran on it, and nothing else.
 
 ```text
@@ -19,7 +19,7 @@ packages/date-util        @erickwendel/date-util, depends on string-util
 packages/string-util      @erickwendel/string-util
 ```
 
-Every package ships an agent skill in `skills/<name>/SKILL.md`. vlt links each one, plus vlt's own skills from `@vltpkg/skills`, into `.claude/skills` and `.agents/skills` when you run `vlt install`. The links point into `node_modules`, so vlt gitignores them: on GitHub those folders only hold that `.gitignore`. `vlt skills list` shows all six.
+`date-util` and `logger` ship an agent skill in `skills/<name>/SKILL.md`. vlt links them, plus vlt's own skills from `@vltpkg/skills`, into `.claude/skills` and `.agents/skills` when you run `vlt install`. The links point into `node_modules`, so vlt gitignores them: on GitHub those folders only hold that `.gitignore`. `vlt skills list` shows all five.
 
 ## Run it
 

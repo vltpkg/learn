@@ -11,8 +11,7 @@
   "exports": "./index.ts",
   "scripts": {
     "test": "node --test",
-    "test:dev": "node --test --watch",
-    "test:cov": "c8 node --test"
+    "test:dev": "node --test --watch"
   },
   "dependencies": {
     "@erickwendel/date-util": "workspace:*"

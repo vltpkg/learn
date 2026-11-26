@@ -1,9 +1,9 @@
 {
-  "workspaces": ["packages/*", "apps/*"],
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
   "config": {
     "allow-skills": ":not(:malware), #@vltpkg/skills"
-  },
-  "catalog": {
-    "c8": "^10.1.3"
   }
 }
